@@ -3,305 +3,313 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tax formulas – Part 1 to 6</title>
-<meta name="claude:search" content="ملخص مرئي بالعربي لقوانين المحاسبة الضريبية (مرزوق) من الجزء 1 إلى 6. تبويبات لكل جزء، كل قانون يليه مثال صغير بأرقام بسيطة. يشمل قائمة الإقرار التفصيلية، الإهلاك، التكاليف واجبة الخصم، التبرعات، الإعفاءات، المهن الحرة والثروة العقارية.">
+<title>قوانين المحاسبة الضريبية – الأجزاء 1 إلى 6</title>
 <style>
-:root{--bg:#f2f3f5;--card:#fff;--tx:#111827;--mut:#4b5563;--line:#d9dee6;--blue:#1d4ed8;--green:#047857;--greenbg:#e6f4ec;--red:#b91c1c;--redbg:#fdecec;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0);color-scheme:light}
+:root{--bg:#f2f3f5;--card:#ffffff;--tx:#111827;--mut:#4b5563;--line:#d9dee6;
+--blue:#1d4ed8;--bluebg:#e8eefc;--green:#047857;--greenbg:#e6f4ec;--red:#b91c1c;--redbg:#fdecec;
+box-sizing:border-box}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font:21px/1.65 "Trebuchet MS",Tahoma,sans-serif}
+body{margin:0;background:var(--bg);color:var(--tx);font:21px/1.65 "Segoe UI",Tahoma,"Trebuchet MS",Verdana,sans-serif;direction:rtl}
 header{padding:24px 18px 8px;max-width:860px;margin:0 auto}
-h1{margin:0;font-size:32px;line-height:1.3}
+h1{margin:0;font-size:34px;line-height:1.25}
 header p{margin:8px 0 0;color:var(--mut);font-size:20px}
-nav{position:sticky;top:0;z-index:5;display:flex;gap:10px;padding:14px 18px;background:var(--bg);overflow-x:auto;direction:ltr}
-nav button{flex:none;border:2px solid #cbd2dd;background:var(--card);color:var(--tx);font:inherit;font-weight:800;font-size:20px;padding:12px 20px;border-radius:999px;cursor:pointer;white-space:nowrap}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:10px;padding:14px 18px;background:var(--bg);overflow-x:auto}
+nav button{flex:none;border:2px solid #cbd2dd;background:var(--card);color:var(--tx);font:inherit;font-weight:800;font-size:20px;padding:14px 22px;border-radius:999px;cursor:pointer;white-space:nowrap}
 nav button[aria-selected="true"]{color:#fff;background:#111827;border-color:#111827}
 main{padding:6px 18px 56px;max-width:860px;margin:0 auto}
 section{display:none}section.on{display:block}
-h2{font-size:26px;margin:28px 0 12px;padding:14px 18px;border-radius:14px;background:#e8eefc;color:#1d4ed8}
-.sub{color:var(--mut);font-size:19px;margin:0 0 8px}
-.card{background:var(--card);border:2px solid var(--line);border-right:10px solid #111827;border-radius:18px;padding:20px;margin:18px 0}
+h2{font-size:27px;line-height:1.35;margin:32px 0 14px;padding:14px 18px;border-radius:14px;background:#e8eefc;color:#1d4ed8}
+.card{background:var(--card);border:2px solid var(--line);border-right:10px solid #111827;border-radius:18px;padding:22px 22px;margin:20px 0}
 .card h3{margin:0 0 10px;font-size:24px}
-.f{background:#f7f8fa;border:2px solid #e2e6ec;border-radius:14px;padding:16px 18px;margin:12px 0;font-weight:800;font-size:22px;line-height:2.1}
+.card p{margin:6px 0;color:var(--mut);font-size:20px}
+.f{background:#f7f8fa;border:2px solid #e2e6ec;border-radius:14px;padding:18px 20px;margin:14px 0;font-weight:800;font-size:22px;line-height:1.8;overflow-x:auto;color:#111827}
 .f small{display:block;font-weight:400;font-size:18px;line-height:1.5;color:var(--mut)}
-.t{padding:3px 10px;border-radius:9px;font-weight:800;background:#eef1f5;color:#111827;white-space:nowrap}
-.tb{color:#1d4ed8;background:#e8eefc}.tg{color:#047857;background:#e6f4ec}.tr{color:#b91c1c;background:#fdecec}.to,.tp{color:#111827;background:#eef1f5}
-.ex{border:2px dashed #9aa3b2;border-radius:14px;padding:14px 18px;margin:12px 0;font-size:20px}
+.ex{border:2px dashed #9aa3b2;border-radius:14px;padding:16px 18px;margin:14px 0;font-size:20px;line-height:1.65}
+.ex b{color:#111827}
+.bar{display:flex;min-height:68px;border-radius:14px;overflow:hidden;margin:14px 0;font-weight:800;font-size:19px;text-align:center}
+.bar div{display:flex;align-items:center;justify-content:center;padding:10px}
+.b1{background:#dbeafe;color:#1e3a8a}.b2{background:#e5e7eb;color:#111827}
 .rules{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+@media(max-width:600px){.rules{grid-template-columns:1fr}}
 .rules div{border-radius:14px;padding:16px 14px;font-size:19px;font-weight:800}
 .up{background:var(--greenbg);color:var(--green)}.down{background:var(--redbg);color:var(--red)}
-.flow{display:flex;flex-direction:column;gap:10px;margin:12px 0}
-.step{display:flex;gap:14px;align-items:center;border-radius:16px;padding:16px;background:#fff;border:2px solid var(--line);font-weight:700;font-size:20px}
-.step i{flex:0 0 42px;height:42px;border-radius:50%;background:#111827;color:#fff;display:flex;align-items:center;justify-content:center;font-style:normal}
-.note{background:#fff7ed;border:2px solid #e5d5b8;border-radius:14px;padding:16px 18px;font-size:19px;font-weight:700;margin:16px 0}
-table{width:100%;border-collapse:collapse;margin:12px 0;font-size:20px}
-td,th{border:2px solid var(--line);padding:10px;text-align:center;font-weight:700}
-th{background:#e8eefc;color:#1d4ed8}
-.grid4{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
-.grid4 div{border-radius:14px;padding:16px 14px;font-size:19px;font-weight:800;line-height:1.6}
-.grid4 b{display:block;font-size:26px}
-@media(max-width:560px){.rules,.grid4{grid-template-columns:1fr}}
+.flow{display:flex;flex-direction:column;gap:10px}
+.step{display:flex;gap:16px;align-items:flex-start;border-radius:16px;padding:18px;background:#fff;border:2px solid var(--line);font-weight:700;font-size:20px}
+.step i{flex:0 0 44px;height:44px;border-radius:50%;background:#111827;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:21px;color:#fff}
+.arrow{text-align:center;color:var(--mut);line-height:1;font-size:22px}
+.note{background:#fff7ed;border:2px solid #e5d5b8;border-radius:14px;padding:16px 18px;font-size:19px;font-weight:700;margin:16px 0;color:#374151}
+.t{padding:3px 10px;border-radius:9px;font-weight:800;color:#111827;background:#eef1f5;display:inline-block}
+.b{color:#1d4ed8;background:#e8eefc}.g{color:#047857;background:#e6f4ec}.r{color:#b91c1c;background:#fdecec}.o,.p{color:#111827;background:#eef1f5}
+.lg{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}.lg .t{font-size:18px;font-weight:700;padding:8px 14px;border-radius:999px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:20px;border-radius:14px;overflow:hidden;border:2px solid var(--line)}
+th{background:#e8eefc;color:#1d4ed8;padding:12px 14px;font-weight:800;text-align:center;border-bottom:2px solid var(--line)}
+td{padding:12px 14px;text-align:center;border-bottom:1px solid var(--line);font-weight:700;background:#fff}
+tr:last-child td{border-bottom:none}
+.rate-big{font-size:26px;display:block;margin:6px 0}
 </style>
 </head>
 <body>
+
 <header>
-<h1>قوانين الضرائب – الأجزاء 1 إلى 6</h1>
-<p>اضغط على الجزء. كل مربع: القانون، وتحته مثال صغير بأرقام سهلة.</p>
+<h1>قوانين المحاسبة الضريبية (القانون 91 لسنة 2005)</h1>
+<p>اضغط على الجزء. كل بوكس فيه القانون كامل ببساطة خالص وبعده مثال صغير.</p>
 </header>
+
 <nav role="tablist">
-<button data-t="p1" aria-selected="true">Part 1</button><button data-t="p2" aria-selected="false">Part 2</button><button data-t="p3" aria-selected="false">Part 3</button><button data-t="p4" aria-selected="false">Part 4</button><button data-t="p5" aria-selected="false">Part 5</button><button data-t="p6" aria-selected="false">Part 6</button>
+<button data-t="p1" aria-selected="true">Part 1: الإقرار والإهلاك</button>
+<button data-t="p2" aria-selected="false">Part 2: أساس الإهلاك</button>
+<button data-t="p3" aria-selected="false">Part 3: التكاليف</button>
+<button data-t="p4" aria-selected="false">Part 4: التبرعات والخسائر</button>
+<button data-t="p5" aria-selected="false">Part 5: المهن الحرة</button>
+<button data-t="p6" aria-selected="false">Part 6: الثروة العقارية</button>
 </nav>
+
 <main>
 
-<!-- ============ PART 1 ============ -->
+<!-- ======================= PART 1 ======================= -->
 <section id="p1" class="on">
-<h2 class="h1c">جزء 1: قائمة الإقرار + الإهلاك</h2>
-<p class="sub">الفكرة: نبدأ من ربح الدفاتر ونصلحه ليبقى ربح الضرائب.</p>
-<div class="card">
-<h3>1. قائمة الإقرار التفصيلية (5 مراحل)</h3>
+<h2>أولاً: قائمة الإقرار التفصيلية (5 مراحل)</h2>
+<p style="color:var(--mut);font-size:19px;margin:0 0 14px">إزاي نعدّل ربح المحاسب عشان نوصّل لصافي الربح اللي الضرائب بتحاسبنا عليه.</p>
+
 <div class="flow">
-<div class="step s1"><i>1</i>صافي الربح المحاسبي (من قائمة الدخل)</div>
-<div class="step s2"><i>2</i>(+) يضاف: مصروفات ما بتتخصمش ضريبيًا، وإيرادات ضريبية مش مكتوبة</div>
-<div class="step s3"><i>3</i>(−) يخصم: إيرادات معفاة/مش خاضعة، ومصروفات مسموح بيها ومش مكتوبة</div>
-<div class="step s4"><i>4</i>(−) يخصم: التبرعات + الخسائر المرحلة</div>
-<div class="step s5"><i>5</i>(−) يستبعد: الإعفاءات = <b>صافي الوعاء الضريبي</b></div>
+<div class="step"><i>1</i><div>صافي الربح المحاسبي (من قائمة الدخل)<br><small style="color:var(--mut);font-weight:400">دي نقطة البداية بتاعتنا في أي مسألة.</small></div></div>
+<div class="arrow">▼</div>
+<div class="step"><i>2</i><div><span class="t r">يضاف (+)</span> : إيرادات غير مسجلة + مصروفات غير مسموح بيها<div class="f" style="margin:8px 0 0">أي غلط <span class="t r">قلّل الربح</span> = نرجّعه ونضيفه</div><small style="color:var(--mut);font-weight:400">الناتج = <b>إجمالي الربح الضريبي</b></small></div></div>
+<div class="arrow">▼</div>
+<div class="step"><i>3</i><div><span class="t g">يخصم (−)</span> : إيرادات غير خاضعة + مصروفات مسموح بيها ومش مسجلة<div class="f" style="margin:8px 0 0">أي غلط <span class="t g">زوّد الربح</span> = نلغيه ونخصمه</div><small style="color:var(--mut);font-weight:400">الناتج = <b>صافي الربح الضريبي</b></small></div></div>
+<div class="arrow">▼</div>
+<div class="step"><i>4</i><div><span class="t g">يخصم (−)</span> : تبرعات للجمعيات الخيرية + الخسائر المرحلة (لحد 5 سنين)<br><small style="color:var(--mut);font-weight:400">الناتج = <b>الوعاء الضريبي</b></small></div></div>
+<div class="arrow">▼</div>
+<div class="step"><i>5</i><div><span class="t b">يستبعد (−)</span> : الإعفاءات<br><small style="color:var(--mut);font-weight:400">الناتج النهائي = <b>صافي الوعاء الضريبي</b></small></div></div>
 </div>
-<div class="f"><span class="t tb">ربح محاسبي</span> + <span class="t tg">إضافات</span> − <span class="t tr">خصومات</span> = <span class="t to">صافي الربح الضريبي</span></div>
-<div class="ex"><b>مثال:</b> ربح 100 + إضافة 20 − خصم 5 = <b>115</b></div>
+
+<h2>ثانياً: إهلاك المجموعة 1 و 2 (القسط الثابت)</h2>
+<div class="bar">
+<div class="b1" style="flex:5">المجموعة 1: مباني، إنشاءات، سفن، طائرات (5%)</div>
+<div class="b2" style="flex:5">المجموعة 2: أصول معنوية مشتراة زي الشهرة (10%)</div>
 </div>
 
 <div class="card">
-<h3>2. الإهلاك: ننسى الإهلاك بتاع الدفاتر ونحسب من جديد</h3>
-<div class="grid4">
-<div class="up">مباني ومنشآت وسفن وطائرات<b>5%</b>قسط ثابت</div>
-<div class="up">أصول معنوية (براءة، علامة)<b>10%</b>قسط ثابت</div>
-<div class="down">حاسبات وبرامج<b>50%</b>أساس إهلاك</div>
-<div class="down">سيارات، أثاث، آلات<b>25%</b>أساس إهلاك</div>
-</div>
-<div class="f"><span class="t to">إهلاك ضريبي</span> = <span class="t tb">التكلفة</span> × <span class="t tr">النسبة</span> × <span class="t tp">المدة</span> <small>(للمجموعتين 1 و 2 فقط)</small></div>
-<div class="rules"><div class="up">إهلاك الدفاتر ➜ <b>يُضاف</b> (مرحلة 2)</div><div class="down">الإهلاك الضريبي ➜ <b>يُخصم</b> (مرحلة 3)</div></div>
-<div class="ex"><b>مثال:</b> مبنى 100,000 × 5% × سنة = 5,000 يُخصم. لو الدفاتر سجلت 4,000 ➜ نضيف 4,000 ونخصم 5,000.</div>
-</div>
-
-<div class="card">
-<h3>3. لو الدفاتر سجلت إهلاك بنسبة غير الضريبة</h3>
-<div class="f"><span class="t to">الإهلاك الضريبي</span> = <span class="t tb">إهلاك الدفاتر</span> × <span class="t tg">النسبة الضريبية</span> ÷ <span class="t tr">نسبة الدفاتر</span></div>
-<div class="ex"><b>مثال:</b> الدفاتر 12,000 بنسبة 8%، الضريبة 5% ➜ 12,000 × 5 ÷ 8 = <b>7,500</b>. نضيف 12,000 ونخصم 7,500.</div>
-<div class="note">لو مشترى أثناء السنة: ضرب في (عدد الشهور ÷ 12).</div>
-</div>
-
-<div class="card">
-<h3>4. بيع أصل ثابت: مكسب أو خسارة رأسمالية</h3>
-<div class="f"><span class="t tb">ناتج محاسبي</span> = <span class="t tg">سعر البيع</span> − (التكلفة − <span class="t to">مجمع إهلاك الدفاتر</span>)<br><span class="t tp">ناتج ضريبي</span> = <span class="t tg">سعر البيع</span> − (التكلفة − <span class="t to">مجمع الإهلاك الضريبي</span>)</div>
-<div class="rules"><div class="up">الضريبي أكبر من المحاسبي ➜ <b>يُضاف الفرق</b></div><div class="down">الضريبي أقل من المحاسبي ➜ <b>يُخصم الفرق</b></div></div>
-<div class="ex"><b>مثال:</b> محاسبي 10 ومكسب ضريبي 30 ➜ نضيف 20. وإذا كان محاسبي 20 وضريبي 10 ➜ نخصم 10.</div>
-<div class="note">مجمع الإهلاك الضريبي = التكلفة × النسبة × عدد السنين. لو سعر البيع مش معروف: نرجع من الناتج المحاسبي.</div>
-</div>
-</section>
-
-<!-- ============ PART 2 ============ -->
-<section id="p2">
-<h2 class="h1c">جزء 2: الإهلاك (أساس الإهلاك) والإهلاك المعجل</h2>
-<p class="sub">للآلات والسيارات والأثاث والحاسبات: بنحسب «أساس الإهلاك» الأول.</p>
-<div class="card">
-<h3>1. أساس الإهلاك</h3>
-<div class="f"><span class="t tb">القيمة الدفترية الضريبية أول السنة</span><br>+ <span class="t tg">تكلفة أصول اشتريناها</span><br>− <span class="t tr">سعر البيع أو التعويض</span><br>− <span class="t to">الإهلاك المعجل</span><br>= <span class="t tp">أساس الإهلاك</span></div>
-<small>القيمة الدفترية الضريبية = التكلفة − مجمع الإهلاك الضريبي أول المدة</small>
-<div class="ex"><b>مثال:</b> 100 + 50 − 20 − 0 = <b>130</b></div>
-</div>
-<div class="card">
-<h3>2. الإهلاك المعجل (للآلات والمعدات فقط)</h3>
-<div class="f"><span class="t to">الإهلاك المعجل</span> = <span class="t tb">تكلفة الآلات المشتراة والمستخدمة</span> × <span class="t tr">30%</span></div>
-<div class="note">شروط: دفاتر منتظمة، آلات ومعدات فقط (مش سيارات)، مرة واحدة في أول سنة استخدام.</div>
-<div class="ex"><b>مثال:</b> اشترينا آلة بـ 100,000 ➜ معجل = 30,000</div>
-</div>
-<div class="card">
-<h3>3. بعد ما نطلع الأساس: 3 احتمالات</h3>
-<div class="flow">
-<div class="step s2"><i>1</i>الأساس موجب وأكبر من 10,000 ➜ الإهلاك = الأساس × (25% أو 50%) + المعجل. الكل يُخصم</div>
-<div class="step s5"><i>2</i>الأساس موجب و 10,000 أو أقل ➜ الإهلاك = الأساس كله + المعجل. الكل يُخصم</div>
-<div class="step s3"><i>3</i>الأساس سالب (−) ➜ الرقم ده <b>ربح رأسمالي ضريبي يُضاف</b>، والمعجل يُخصم</div>
-</div>
-<div class="ex"><b>مثال 1:</b> أساس 130,000 ➜ 130,000 × 25% = 32,500 يُخصم.<br><b>مثال 2:</b> أساس 8,000 ➜ يُخصم 8,000 كلها.<br><b>مثال 3:</b> أساس −60,000 ➜ يُضاف 60,000.</div>
-</div>
-<div class="card">
-<h3>4. معاملة أرقام الدفاتر (للمجموعتين 3 و 4)</h3>
 <div class="rules">
-<div class="up">إهلاك الدفاتر ➜ يُضاف</div><div class="down">ربح رأسمالي في الدفاتر ➜ يُخصم</div>
-<div class="up">خسارة رأسمالية في الدفاتر ➜ تُضاف</div><div class="down">إهلاك ضريبي (عادي + معجل) ➜ يُخصم</div>
+<div class="up">مباني ومنشآت وسفن وطائرات<span class="rate-big">5%</span>قسط ثابت</div>
+<div class="up">أصول معنوية (براءة، علامة)<span class="rate-big">10%</span>قسط ثابت</div>
+<div class="down">حاسبات وبرامج<span class="rate-big">50%</span>أساس إهلاك</div>
+<div class="down">سيارات، أثاث، آلات<span class="rate-big">25%</span>أساس إهلاك</div>
 </div>
-<div class="note">في المجموعتين 3 و 4 مفيش مقارنة. نلغي كل ما سجله المحاسب وبعدين نحسب من وجهة نظر الضرائب.</div>
+<div class="f">إهلاك ضريبي = <span class="t b">التكلفة</span> × <span class="t r">النسبة</span> × <span class="t o">المدة</span><small>(للمجموعتين 1 و 2 فقط)</small></div>
+</div>
+
+<div class="card">
+<h3>2. اختصار سريع (لو مديك الإهلاك المحاسبي ومش مديك التكلفة)</h3>
+<div class="f"><span class="t g">الإهلاك الضريبي</span> = <span class="t r">الإهلاك المحاسبي</span> × ( <span class="t g">النسبة الضريبية</span> ÷ <span class="t r">النسبة المحاسبية</span> )</div>
+<div class="ex"><b>مثال صغير:</b> إهلاك مباني محاسبي 12,000 ج بمعدل 8%. الإهلاك الضريبي = 12,000 × (5 ÷ 8) = <b>7,500 ج</b>. يبقى <span class="t r">يضاف 12,000</span> و <span class="t g">يخصم 7,500</span>.</div>
+</div>
+
+<div class="card">
+<h3>3. بيع أصل ثابت (مجموعة 1 و 2)</h3>
+<p>هنا بنقارن بين اللي المحاسب سجله واللي الضرائب عايزاه:</p>
+<div class="f"><span class="t r">الناتج المحاسبي</span> = سعر البيع − (التكلفة − مجمع الإهلاك المحاسبي)<br><span class="t g">الناتج الضريبي</span> = سعر البيع − (التكلفة − مجمع الإهلاك الضريبي)</div>
+<div class="rules">
+<div class="down">ربح المحاسب أقل / خسارته أكبر → الفرق يضاف (+)</div>
+<div class="up">ربح المحاسب أكبر / خسارته أقل → الفرق يخصم (−)</div>
+</div>
+<div class="ex"><b>مثال صغير:</b> المحاسب سجل ربح بيع مبنى 10,000 ج، والضرائب حسبته 30,000 ج. يبقى المحاسب أقل بـ 20,000 → <span class="t r">يضاف 20,000</span>.</div>
 </div>
 </section>
 
-<!-- ============ PART 3 ============ -->
-<section id="p3">
-<h2 class="h1c">جزء 3: التكاليف واجبة الخصم وغير واجبة الخصم</h2>
-<p class="sub">السؤال الواحد: المصروف ده بيتخصم ضريبيًا ولا لأ؟ لو لأ ➜ نضيفه.</p>
+<!-- ======================= PART 2 ======================= -->
+<section id="p2">
+<h2>أولاً: أساس الإهلاك (المجموعة 3 و 4)</h2>
+<div class="bar">
+<div class="b1" style="flex:5">المجموعة 3: حاسب آلي وبرامج (50%)</div>
+<div class="b2" style="flex:5">المجموعة 4: سيارات، أثاث، آلات (25%)</div>
+</div>
+
+<div class="note">🚨 مفيش مقارنات هنا! أول خطوة نلغي كل اللي المحاسب سجله بالكامل:<br>
+• الإهلاك المحاسبي → <span class="t r">يضاف (+)</span> &nbsp; • الربح الرأسمالي المحاسبي → <span class="t g">يخصم (−)</span> &nbsp; • الخسارة الرأسمالية المحاسبية → <span class="t r">تضاف (+)</span></div>
+
 <div class="card">
-<h3>1. الضرائب والرسوم</h3>
-<div class="grid4">
-<div class="down">مش بتتخصم ➜ تُضاف<br>ضريبة الدخل، ضريبة المرتبات، القيمة المضافة (المنشأة مش المستهلك)، الجمركية على الأصول الثابتة</div>
-<div class="up">بتتخصم ➜ لا تعديل<br>العقارية على منشأة شغالة، جمركية على بضاعة، دمغات ورسوم، رخص سيارات النشاط (لازم مدفوعة فعلًا)</div>
+<h3>1. معادلة أساس الإهلاك</h3>
+<div class="f"><span class="t b">أساس الإهلاك</span> = <span class="t o">القيمة الدفترية الضريبية أول الفترة</span><br>+ <span class="t g">تكلفة الأصول المشتراة</span><br>− <span class="t r">سعر بيع الأصول المباعة (أو التعويض)</span><br>− <span class="t o">الإهلاك المعجل (30% للآلات والمعدات فقط!)</span></div>
+<div class="lg">
+<span class="t o">القيمة الدفترية أول الفترة = التكلفة − مجمع الإهلاك الضريبي</span>
+<span class="t b">الإهلاك المعجل = 30% × تكلفة الآلة الجديدة/المستعملة أول سنة استخدام</span>
 </div>
-<div class="note">الغرامات على تأخير سداد الضرائب ➜ مش بتتخصم. مثال: 3,000 غرامة ➜ تُضاف 3,000.</div>
 </div>
+
+<div class="card">
+<h3>2. الاحتمالات الـ 3 لأساس الإهلاك</h3>
+<div class="flow">
+<div class="step"><i>1</i><div><b>موجب وأكبر من 10,000</b><div class="f" style="margin:6px 0 0">الإهلاك العادي = أساس الإهلاك × (50% أو 25%) → <span class="t g">يخصم</span></div></div></div>
+<div class="step"><i>2</i><div><b>10,000 أو أقل (موجب)</b><div class="f" style="margin:6px 0 0">أساس الإهلاك كله يتخصم كإهلاك ضريبي → <span class="t g">يخصم بالكامل</span></div></div></div>
+<div class="step"><i>3</i><div><b>بالسالب (−)</b><div class="f" style="margin:6px 0 0">ربح رأسمالي ضريبي → <span class="t r">يضاف في الإقرار</span></div></div></div>
+</div>
+<div class="note">⚡ خلي بالك: الإهلاك المعجل (30%) للآلات والمعدات فقط بيتخصم <b>مرتين</b>: مرة جوه معادلة أساس الإهلاك، ومرة في المرحلة 3 من الإقرار مع الإهلاك العادي.</div>
+</div>
+
+<div class="card">
+<h3>3. أمثلة صغيرة</h3>
+<div class="ex"><b>مثال عادي (آلات):</b> أول الفترة 300,000 + شراء 100,000 − معجل 30,000 (30%×100,000) = <b>370,000</b> (أكبر من 10,000). الإهلاك العادي = 370,000 × 25% = 92,500. إجمالي ما <span class="t g">يخصم</span> = 92,500 + 30,000 = <b>122,500 ج</b>.</div>
+<div class="ex"><b>مثال سالب (سيارات):</b> أول الفترة 400,000 + شراء 100,000 − تعويض حريق 560,000 = <b>−60,000</b>. ده رقم سالب يبقى ربح رأسمالي ضريبي <span class="t r">يضاف 60,000</span>.</div>
+</div>
+</section>
+
+<!-- ======================= PART 3 ======================= -->
+<section id="p3">
+<h2>1. الضرائب والرسوم (أساس نقدي — لازم مسددة فعلاً!)</h2>
+<div class="rules">
+<div class="up">✅ مسموح بخصمها:<br>• الضريبة العقارية على مبنى المنشأة<br>• جمارك البضاعة ومستلزمات الإنتاج<br>• الدمغة ورخص سيارات النشاط<br>• رسوم الإنتاج</div>
+<div class="down">❌ مش مسموح بيها (تضاف):<br>• ضريبة الدخل<br>• القيمة المضافة (VAT)<br>• ضريبة المرتبات<br>• جمارك الأصول الثابتة (تضاف للأصل وتُهلك)<br>• غرامات تأخير سداد الضرائب</div>
+</div>
+
 <div class="card">
 <h3>2. الديون المعدومة: 3 أرقام لازم تتحقق</h3>
-<div class="f">مر <span class="t tr">12 شهر</span> على الاستحقاق<br>أو <span class="t tb">الدين الواحد ≤ 10,000</span><br>أو <span class="t tg">المجموع ≤ 1% × رصيد المدينين</span></div>
-<div class="ex"><b>مثال:</b> رصيد المدينين 1,500,000 ➜ الحد 15,000. دين 5,000 + دين 7,000 = 12,000 (أقل) ➜ يُخصم ولا تعديل.</div>
-<div class="rules"><div class="up">مصروف ديون معدومة بشروطه ➜ لا تعديل</div><div class="down">مخصص ديون مشكوك فيها (AFDA) ➜ <b>يُضاف</b></div><div class="down">دين معدوم لا يحقق الشروط ➜ <b>يُضاف</b></div><div class="up">دين معدوم محصل لم يُسجل ➜ يُضاف (سبق اعتماده يُخصم من المحصل)</div></div>
-<div class="note">دين معدوم محصل 20,000 اعتمدته الضرائب قبل كده بنسبة 25% ➜ يُضاف 5,000 (أي 25%).</div>
+<div class="f">مر <span class="t r">12 شهر</span> على الاستحقاق<br>أو <span class="t b">الدين الواحد ≤ 10,000</span><br>أو <span class="t g">المجموع ≤ 1% × رصيد المدينين</span></div>
+<div class="ex"><b>مثال:</b> رصيد المدينين 1,500,000 ← الحد 15,000. دين 5,000 + دين 7,000 = 12,000 (أقل) ← يُخصم ولا تعديل.</div>
 </div>
+
 <div class="card">
 <h3>3. مكافأة نهاية الخدمة (في صندوق ذمة مستقلة)</h3>
-<div class="f"><span class="t tg">الحد الأقصى</span> = <span class="t tb">20%</span> × <span class="t to">المرتبات السنوية</span><br><span class="t tr">يُضاف</span> = <span class="t tb">المسجل</span> − <span class="t tg">الحد الأقصى</span> (لو موجب)</div>
-<div class="ex"><b>مثال:</b> مرتبات شهرية 60,000 × 12 = 720,000 ➜ الحد 144,000. مسجل 112,000 ➜ أقل من الحد ➜ لا تعديل. مسجل 65,000 على مرتبات 300,000 (الحد 60,000) ➜ يُضاف 5,000.</div>
-<div class="note">لو مفيش صندوق ذمة مستقلة ➜ كله يُضاف.</div>
+<div class="f"><span class="t g">الحد الأقصى</span> = <span class="t b">20%</span> × المرتبات السنوية<br><span class="t r">يُضاف</span> = <span class="t b">المسجل</span> − <span class="t g">الحد الأقصى</span> (لو موجب)</div>
+<div class="ex"><b>مثال:</b> مرتبات شهرية 60,000 × 12 = 720,000 ← الحد 144,000. مسجل 112,000 ← أقل من الحد ← لا تعديل. مسجل 65,000 على مرتبات 300,000 (الحد 60,000) ← يُضاف 5,000.</div>
+<div class="note">لو مفيش صندوق ذمة مستقلة ← كله يُضاف.</div>
+</div>
+
+<h2>4. الجزاءات والغرامات + التأمين</h2>
+<div class="rules">
+<div class="up">✅ غرامات مسموحة:<br>غرامات التعاقد وتأخير توريد بضاعة (مرتبطة بالنشاط).</div>
+<div class="down">❌ غرامات ممنوعة (تضاف):<br>غش تجاري، مخالفة تسعيرة، مخالفة قانون الضرائب، جنحة أو جناية عمدية.</div>
 </div>
 <div class="card">
-<h3>4. أقساط التأمين والتأمينات الاجتماعية</h3>
-<div class="grid4">
-<div class="down">تأمين على حياة صاحب المنشأة أو والده ➜ يُضاف<br>على الزوجة والأولاد القصر ➜ ضمن الحد 3,000 في السنة</div>
-<div class="up">حصة صاحب العمل من التأمينات الاجتماعية ➜ تُخصم، وحصة العامل ➜ تُضاف</div>
+<h3>5. التأمين على حياة الممول + التأمينات الاجتماعية</h3>
+<div class="f"><span class="t g">تأمين على حياة الممول</span> (لصالحه / زوجته / أولاده القصر فقط) بحد أقصى <span class="t b">3,000 ج سنوياً</span></div>
+<div class="note">لو التأمين لصالح والدته أو على حياة زوجته → <span class="t r">يضاف بالكامل</span>.<br>التأمينات الاجتماعية: حصة صاحب العمل <span class="t g">مسموحة</span> | حصة العامل <span class="t r">تضاف</span>.</div>
 </div>
-<div class="ex"><b>مثال:</b> تأمينات 5,000 منها 3,500 صاحب عمل ➜ نضيف 1,500 (حصة العامل).</div>
-</div>
-<div class="card">
-<h3>5. غرامات وتعويضات</h3>
-<div class="rules"><div class="up">مرتبطة بالعقود والنشاط (تأخير توريد، مخالفة شروط العقد) ➜ <b>تُخصم</b>، لا تعديل</div><div class="down">غش تجاري، تقليد علامات، مخالفة قانون الضرائب، جنحة عمدية ➜ <b>تُضاف</b></div></div>
-</div>
+
 <div class="card">
 <h3>6. أشياء تانية بتتضاف</h3>
-<div class="grid4">
-<div class="down">مصروف شخصي: نصف العقارية لو جزء من البيت بيسكنه صاحب المنشأة ➜ يُضاف النصف</div>
-<div class="down">مخصص هبوط أسعار المخزون ➜ يُضاف</div>
-<div class="down">أي مخصص (احتمالي) ➜ يُضاف</div>
-<div class="down">الخسائر المرحلة: ضمن المصروفات ➜ تُضاف ثم تُخصم مرحلة 4</div>
+<div class="rules">
+<div class="down">مصروف شخصي: نصف العقارية لو جزء من البيت بيسكنه صاحب المنشأة ← يُضاف النصف</div>
+<div class="down">مخصص هبوط أسعار المخزون ← يُضاف</div>
+<div class="down">أي مخصص (احتمالي) ← يُضاف</div>
+<div class="down">الخسائر المرحلة: ضمن المصروفات ← تُضاف ثم تُخصم مرحلة 4</div>
 </div>
 </div>
 </section>
 
-<!-- ============ PART 4 ============ -->
+<!-- ======================= PART 4 ======================= -->
 <section id="p4">
-<h2 class="h1c">جزء 4: التبرعات + الخسائر المرحلة + الإعفاءات</h2>
-<div class="card">
-<h3>1. التبرعات: لمين؟</h3>
-<div class="grid4">
-<div class="up">لجهة حكومية (مستشفى، جامعة، مدرسة، بنك ناصر)<b>كلها تُخصم</b>لا تعديل لو اتسجلت</div>
-<div class="down">لأفراد، أحزاب، جهات خارج مصر، موائد رحمن<b>لا تُخصم</b>تُضاف</div>
-</div>
-<div class="f">جمعيات خيرية ➜ تُضاف في مرحلة 2 مؤقتًا<br>ثم تُخصم في مرحلة 4 الأقل من:<br><span class="t tb">المدفوع فعلًا</span> و <span class="t tg">صافي الربح الضريبي × 10 ÷ 110</span></div>
-<div class="ex"><b>مثال:</b> صافي ربح ضريبي 110,000 ➜ الحد 10,000. مدفوع 12,000 ➜ يُخصم الأقل = <b>10,000</b>.</div>
-</div>
-<div class="card">
-<h3>2. الخسائر المرحلة (ماده 29)</h3>
+<h2>1. التبرعات (3 أنواع)</h2>
 <div class="flow">
-<div class="step s3"><i>1</i>خسارة ضريبية (مش محاسبية)، وتُرحل حتى 5 سنين</div>
-<div class="step s5"><i>2</i>الأقدم أولًا، ولنفس الممول فقط</div>
-<div class="step s4"><i>3</i>تُخصم في مرحلة 4 بعد التبرعات</div>
+<div class="step"><i>1</i><div><b>جهات حكومية / جامعات / مستشفيات حكومية / بنك ناصر</b><br><span class="t g">مسموحة بالكامل</span> (بشرط السداد الفعلي).</div></div>
+<div class="step"><i>2</i><div><b>أفراد / فقراء / موائد الرحمن / أحزاب سياسية / جهات خارج مصر</b><br><span class="t r">ممنوعة بالكامل → تضاف نهائياً (+)</span></div></div>
+<div class="step"><i>3</i><div><b>جمعيات خيرية مصرية مشهرة</b><div class="f" style="margin:6px 0 0">① <span class="t r">تضاف مؤقتاً</span> في المرحلة 2<br>② <span class="t g">تخصم</span> في المرحلة 4 بـ <b>الأقل</b> بين:<br>• التبرع الفعلي المدفوع<br>• الحد الأقصى = صافي الربح الضريبي × (10 ÷ 110)</div></div></div>
 </div>
-<div class="f">الخسارة المحاسبية المكتوبة ضمن المصروفات ➜ <span class="t tg">تُضاف</span> في مرحلة 2<br>ثم <span class="t tr">الخسارة الضريبية</span> تُخصم في مرحلة 4</div>
-<div class="ex"><b>مثال:</b> خسارة ضريبية مرحلة 40,000 (عمرها أقل من 5 سنين) ➜ تُخصم 40,000.</div>
-</div>
+
+<h2>2. الخسائر المرحلة (مادة 29)</h2>
 <div class="card">
-<h3>3. الإعفاءات المحددة بمدة</h3>
-<div class="grid4">
-<div class="up">منتجات داجنة، تربية مواشي، نحل، مصايد، مزارع أسماك<b>10 سنين</b></div>
-<div class="up">استصلاح واستزراع الأراضي<b>10 سنين</b></div>
+<h3>شروط ترحيل الخسارة</h3>
+<div class="f">تتخصم في <span class="t b">المرحلة 4</span> (مش في المصروفات!)<br>لو المحاسب سجلها مصروف → <span class="t r">تضاف في المرحلة 2</span> ثم <span class="t g">تخصم في المرحلة 4</span></div>
+<p>• الخسارة <b>الضريبية فقط</b> (مش المحاسبية).</p>
+<p>• تترحّل لحد <b>5 سنين قدام</b> بقاعدة <b>الأقدم فالأحدث</b>.</p>
+<p>• لنفس الممول والنشاط (لا تورث ولا تنتقل بالبيع).</p>
 </div>
-<div class="f">مشروع جديد بتمويل الصندوق الاجتماعي (5 سنين): يُعفى <b>الأقل</b> من:<br>① <span class="t tb">الربح × نسبة التمويل</span> ② <span class="t tg">50% × الربح</span> ③ <span class="t tr">50,000</span></div>
-<div class="ex"><b>مثال:</b> رأس مال 300,000، تمويل الصندوق 225,000 ➜ 75%. ربح 90,000 ➜ 67,500 | 45,000 | 50,000 ➜ يُعفى <b>45,000</b>.</div>
-</div>
+
+<h2>3. الإعفاءات (مادة 31 — المرحلة 5)</h2>
 <div class="card">
-<h3>4. إعفاءات الفوائد (مرتبطة بإيرادات رؤوس الأموال)</h3>
-<p style="margin:0">فوائد البنك الأهلي والبنك المركزي والودائع وشهادات الاستثمار: معفاة، وتُخصم في <b>مرحلة 5</b>.</p>
-<div class="rules"><div class="up">الإيراد معفى ومسجل ➜ يُخصم في مرحلة 5 فقط</div><div class="down">الإيراد معفى وغير مسجل ➜ يُضاف مرحلة 2 ثم يُخصم مرحلة 5</div></div>
-<div class="f"><span class="t tg">تكلفة التمويل</span> المتعلقة بإيراد معفى ➜ <span class="t tr">تُضاف</span> (لأنها مش تكلفة واجبة الخصم)</div>
-<div class="ex"><b>مثال:</b> فوائد 7,000 غير مسجلة وتكلفة تمويل 1,500 مسجلة ➜ نضيف 7,000 ونضيف 1,500 ونخصم 7,000 في مرحلة 5.</div>
+<h3>إعفاءات محددة المدة</h3>
+<div class="f"><span class="t g">10 سنين إعفاء:</span> استصلاح أراضي، إنتاج داجني، نحل، مواشي، مزارع سمك</div>
+<div class="f"><span class="t b">الصندوق الاجتماعي (5 سنين، دفاتر منتظمة):</span><br>نعفي <b>الأقل</b> بين 3 أرقام:<br>1. صافي الربح × (قرض الصندوق ÷ رأس المال المستثمر)<br>2. 50% × صافي الربح السنوي<br>3. 50,000 جنيه</div>
+<div class="note">عوائد الودائع وشهادات الادخار والبنك المركزي: لازم تكون مسجلة في الدخل (لو مش مسجلة <span class="t r">تضاف م2</span>) وتتخصم في <span class="t g">المرحلة 5</span>. وتكلفة تمويلها <span class="t r">تضاف في م2</span>.</div>
 </div>
 </section>
 
-<!-- ============ PART 5 ============ -->
+<!-- ======================= PART 5 ======================= -->
 <section id="p5">
-<h2 class="h1c">جزء 5: المهن الحرة (محامي، طبيب، محاسب...)</h2>
-<p class="sub">شروطها: استقلال، العمل هو الأساسي، اعتياد، قصد الربح. الأساس النقدي (اللي اتقبض واتدفع فعلًا).</p>
+<h2>إيرادات المهن الحرة (غير التجارية)</h2>
+<div class="note">الأساس <b>النقدي</b> (اللي اتحصل واللي اتدفع فعلاً)، ما عدا الإهلاك (استحقاق).<br>الجوائز العلمية لا تخضع للضريبة (ومصروفاتها لا تخصم).</div>
+
+<div class="bar">
+<div class="b1" style="flex:5">الحالة 1: يمسك دفاتر منتظمة</div>
+<div class="b2" style="flex:5">الحالة 2: لا يمسك دفاتر منتظمة</div>
+</div>
+
 <div class="card">
-<h3>أ) عنده دفاتر منتظمة: 4 خطوات</h3>
-<div class="flow">
-<div class="step s1"><i>1</i>إجمالي الإيرادات الخاضعة (نقدي) − تكاليف مزاولة المهنة</div>
-<div class="step s2"><i>2</i>(−) التبرعات = صافي الإيراد قبل خصم التبرعات</div>
-<div class="step s5"><i>3</i>(−) معاشات + تأمين حياة = صافي بعد التبرعات</div>
-<div class="step s3"><i>4</i>(−) خسائر مرحلة = <b>الوعاء الخاضع</b></div>
+<h3>الحالة 1: يمسك دفاتر منتظمة</h3>
+<div class="f">1. إجمالي الإيرادات الخاضعة (داخل وخارج مصر + صافي الدورات + أرباح رأسمالية + صافي التنازل عن المكتب)<br>
+2. <span class="t g">(−) تكاليف مزاولة النشاط:</span><br>
+&nbsp;&nbsp;(أ) مؤيدة بمستندات + (ب) الإهلاك الضريبي + (ج) غير مؤيدة = الأقل بين (الفعلي أو 7% × أ) + 80% من المصروفات المشتركة<br>
+3. = صافي الإيراد قبل التبرعات<br>
+4. <span class="t g">(−) التبرعات:</span> حكومة (كامل) + جمعيات خيرية (الأقل بين الفعلي أو 10% × صافي الإيراد)<br>
+5. = صافي الإيراد بعد التبرعات<br>
+6. <span class="t g">(−) معاشات النقابة + تأمين على حياة الممول:</span> الأقل بين (الفعلي أو 15% × صافي الإيراد أو 10,000 ج)<br>
+7. <span class="t g">(−) الخسائر المرحلة</span><br>
+8. = <span class="t b">الوعاء الخاضع للضريبة</span></div>
 </div>
-</div>
+
 <div class="card">
-<h3>تكاليف مزاولة المهنة</h3>
-<div class="f"><span class="t tb">مصروف مؤيد بمستندات</span> ➜ يُخصم كله<br><span class="t tr">مصروف غير مؤيد</span> ➜ الأقل من: <span class="t to">الفعلي</span> و <span class="t tg">7% × المؤيد المدفوع نقدًا</span><br><span class="t tp">إهلاك</span> = التكلفة × النسبة × المدة<br><span class="t to">مصروف مشترك</span> (سيارة) ➜ يُخصم <b>80%</b> فقط</div>
-<div class="ex"><b>مثال:</b> مؤيد 29,000 ➜ الحد 7% = 2,030. غير مؤيد فعلي 2,000 ➜ يُخصم 2,000 (الأقل).</div>
-</div>
-<div class="card">
-<h3>التبرعات</h3>
-<div class="f"><span class="t tg">حكومية</span> ➜ بما لا يزيد عن صافي الإيراد<br><span class="t tb">جمعيات خيرية</span> ➜ الأقل من <span class="t to">قيمة التبرع</span> و <span class="t tr">10% × صافي الإيراد</span><br><span class="t tr">تبرعات الفقراء</span> ➜ لا تُخصم</div>
-<div class="ex"><b>مثال:</b> صافي إيراد 20,000 ➜ الحد 2,000. تبرع 1,500 ➜ يُخصم 1,500.</div>
-</div>
-<div class="card">
-<h3>المعاشات والتأمين (بعد التبرعات)</h3>
-<div class="f">يُخصم الأقل من:<br>① <span class="t tb">الفعلي</span> (معاشات + نصف قسط التأمين المشترك) ② <span class="t tg">15% × الوعاء</span> ③ <span class="t tr">10,000</span></div>
-<div class="ex"><b>مثال:</b> الفعلي 3,500 | 15% × 12,000 = 1,800 | 10,000 ➜ يُخصم <b>1,800</b>.</div>
-<div class="note">التأمين على حياة الممول فقط (لو مشترك مع الزوجة والأولاد ➜ نصف القسط).</div>
-</div>
-<div class="card">
-<h3>ب) مفيش دفاتر منتظمة (تقدير جزافي)</h3>
-<div class="f"><span class="t tr">تكاليف المهنة</span> = <span class="t tb">10%</span> × <span class="t tg">إجمالي الإيرادات الخاضعة</span><br>ثم نخصم التبرعات فقط (نفس الحدود).<br><b>مفيش:</b> معاشات، تأمين، خسائر مرحلة</div>
-<div class="ex"><b>مثال:</b> إيرادات 53,000 ➜ تكاليف 5,300 ➜ صافي 47,700. حكومي 6,500 ➜ وهكذا.</div>
-</div>
-<div class="card">
-<h3>الإيرادات: إيه الخاضع وإيه لأ؟</h3>
-<div class="grid4">
-<div class="up">خاضع: أتعاب نقدية (مقدم ومؤخر)، استشارات، دورات (إيراد − تكلفة)، أتعاب خارج مصر، ربح رأسمالي (بيع − دفتري)</div>
-<div class="down">غير خاضع: الجوائز العلمية، والتكاليف المرتبطة بإيراد غير خاضع لا تُخصم</div>
-</div>
-<div class="note">إعفاءات (مادة 36): تأليف وترجمة كتب، أعضاء هيئة التدريس عن مؤلفاتهم، الفنانين التشكيليين، وأصحاب المهن في نقابات مهنية (حد أقصى 50,000 سنويًا).</div>
+<h3>الحالة 2: لا يمسك دفاتر منتظمة</h3>
+<div class="f">1. إجمالي الإيرادات الخاضعة<br>
+2. <span class="t g">(−) تكاليف حكمية</span> = <span class="t b">10% × إجمالي الإيرادات</span><br>
+3. = صافي الإيراد قبل التبرعات<br>
+4. <span class="t g">(−) التبرعات</span> (حكومة + جمعيات خيرية بحد أقصى 10%)<br>
+5. = <span class="t b">الوعاء الخاضع للضريبة</span></div>
+<div class="note">⛔ مفيش هنا معاشات نقابة ولا تأمين حياة ولا خسائر مرحلة!</div>
 </div>
 </section>
 
-<!-- ============ PART 6 ============ -->
+<!-- ======================= PART 6 ======================= -->
 <section id="p6">
-<h2 class="h1c">جزء 6: الثروة العقارية (بيع وتأجير)</h2>
+<h2>أولاً: التصرف (البيع) في العقارات (فيما عدا القرى)</h2>
 <div class="card">
-<h3>1. بيع عقار (التصرف)</h3>
-<div class="f"><span class="t to">ضريبة التصرفات</span> = <span class="t tb">2.5%</span> × <span class="t tg">سعر البيع الإجمالي</span></div>
-<p style="margin:0">البائع هو اللي يدفع خلال 30 يومًا. مفيش خصم تكاليف.</p>
-<div class="ex"><b>مثال:</b> بيع بـ 1,000,000 ➜ 1,000,000 × 2.5% = <b>25,000</b></div>
-<div class="note">مش خاضع: نزع ملكية، تبرع للحكومة، حصة في شركة مساهمة (5 سنين)، هبة للأب/الأم/الأجداد/الأبناء/الأحفاد.</div>
+<h3>ضريبة التصرفات العقارية</h3>
+<div class="f"><span class="t r">ضريبة التصرفات</span> = إجمالي سعر البيع × <span class="t b">2.5%</span></div>
+<p>يدفعها <b>البائع</b> خلال 30 يوم من البيع — ولا يُخصم عمولة سمسار أو أتعاب محاماة.</p>
+<div class="ex"><b>مثال صغير:</b> باع عقار بـ 4,600,000 ج ودفع سمسرة 250,000 ج. الضريبة = 4,600,000 × 2.5% = <b>115,000 ج</b>.</div>
+<div class="note">تصرفات معفاة: نزع ملكية / بيع إجباري، تبرع للحكومة، هبة للأبناء/الآباء/الأجداد، حصة في شركة مساهمة (احتفاظ بالأسهم 5 سنين).</div>
 </div>
+
+<h2>ثانياً: استغلال الثروة العقارية (تأجير)</h2>
 <div class="card">
-<h3>2. إيراد التأجير (استغلال)</h3>
-<div class="f"><span class="t tb">محدد المدة</span> = الطوابق × الشقق × الشهور × الإيجار الشهري<br><span class="t tp">مفروش</span> = الطوابق × الشقق × الشهور × الإيجار الشهري<br><span class="t tg">الإجمالي</span> = محدد + مفروش<br>(−) <span class="t tr">50% × الإجمالي</span> (تكاليف تقديرية)<br>(−) <span class="t to">الضريبة العقارية المسددة فقط</span><br>= <span class="t tp">صافي الثروة العقارية</span></div>
-<div class="ex"><b>مثال:</b> 2 شقة × 10 شهور × 1,000 = 20,000. 50% = 10,000 ➜ صافي 10,000. عقارية مسددة 500 ➜ <b>9,500</b>.</div>
-<div class="note">لو الإيجار الشهري محدد: تضرب في عدد الشهور الفعلي. مصروفات الصيانة والمياه ما بتتخصمش (50% حكمًا). السكن الخاص للممول وأولاده القصر لا ضريبة عليه.</div>
+<h3>معادلة الإيجار المحدد المدة + المفروش</h3>
+<div class="f">إيراد الإيجار المحدد المدة = طوابق × شقق × شهور × إيجار شهري<br>
+(+) إيراد الإيجار المفروش = طوابق × شقق × شهور × إيجار شهري<br>
+= <span class="t b">إجمالي الإيرادات</span><br>
+<span class="t g">(−) التكاليف المقدرة الحكمية = 50% × إجمالي الإيرادات</span><br>
+= صافي القيمة الإيجارية<br>
+<span class="t g">(−) الضريبة العقارية المسددة فعلاً فقط</span><br>
+= <span class="t b">صافي إيرادات الثروة العقارية</span> (يدرج بالوعاء)</div>
+<div class="note">• أي مصاريف فعلية (صيانة / مياه / نور / فرش) لا يعتد بها!<br>• الضريبة العقارية المستحقة ومش مسددة = صفر.<br>• سكن الممول وأولاده القصر معفى ولا يحسب له إيجار.</div>
 </div>
+
 <div class="card">
 <h3>3. الضريبة على الدخل (شرائح)</h3>
-<div class="f"><span class="t tb">إجمالي الدخل</span> = تجاري + مهن حرة + <span class="t tg">ثروة عقارية</span></div>
-<table><tr><th>الشريحة</th><th>السعر</th></tr>
-<tr><td>حتى 40,000</td><td>0%</td></tr><tr><td>40,000 – 55,000</td><td>10%</td></tr><tr><td>55,000 – 70,000</td><td>15%</td></tr><tr><td>فوق 70,000</td><td>20%</td></tr></table>
+<div class="f"><span class="t b">إجمالي الدخل</span> = تجاري + مهن حرة + <span class="t g">ثروة عقارية</span></div>
+<table>
+<thead>
+<tr><th>الشريحة</th><th>السعر</th></tr>
+</thead>
+<tbody>
+<tr><td>حتى 40,000</td><td>0%</td></tr>
+<tr><td>40,000 – 55,000</td><td>10%</td></tr>
+<tr><td>55,000 – 70,000</td><td>15%</td></tr>
+<tr><td>فوق 70,000</td><td>20%</td></tr>
+</tbody>
+</table>
 <div class="ex"><b>مثال:</b> دخل 75,000: 0 + 15,000 × 10% (1,500) + 15,000 × 15% (2,250) + 5,000 × 20% (1,000) = <b>4,750</b></div>
-<div class="f"><span class="t tr">الضريبة المستحقة</span> = ضريبة التصرفات + ضريبة الدخل</div>
+<div class="f"><span class="t r">الضريبة المستحقة</span> = ضريبة التصرفات + ضريبة الدخل</div>
 </div>
 </section>
 
 </main>
+
 <script>
-document.querySelectorAll("nav button").forEach(function(b){
-b.addEventListener("click",function(){
-document.querySelectorAll("nav button").forEach(function(x){x.setAttribute("aria-selected","false")});
-b.setAttribute("aria-selected","true");
-document.querySelectorAll("section").forEach(function(s){s.classList.remove("on")});
-document.getElementById(b.dataset.t).classList.add("on");
+var tabs=document.querySelectorAll("nav button"),secs=document.querySelectorAll("section");
+tabs.forEach(function(b){b.addEventListener("click",function(){
+tabs.forEach(function(x){x.setAttribute("aria-selected",x===b?"true":"false")});
+secs.forEach(function(s){s.classList.toggle("on",s.id===b.dataset.t)});
 window.scrollTo(0,0);
-});
-});
+})});
 </script>
 </body>
 </html>
